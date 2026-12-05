@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee/mhmmdluthfi/viral-ai-one-line-jokes-1d557fee/rank.svg)](https://make.fun/bounty/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee)
 [![reward](https://make.fun/badge/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee/mhmmdluthfi/viral-ai-one-line-jokes-1d557fee/reward.svg)](https://make.fun/bounty/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee?utm_source=github&utm_medium=readme&utm_campaign=u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee)
 
-A deterministic program that writes one original one-line joke about AI to /output/entry.txt: prompt injection framed as the one burglary where the victim follows the burglar's note and thanks him for the feedback.
+A deterministic program that writes one original one-line joke about AI to /output/entry.txt: prompt injection framed as the one burglary where the victim lets the burglar in and offers to help him steal.
 
 ## Run it
 
